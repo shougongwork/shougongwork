@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ## 网站
 
-手工活咨询静态网站已部署在 GitHub Pages：
+手工活咨询静态网站发布地址（启用 GitHub Pages 后访问）：
 
 https://shougongwork.github.io/shougongwork/
 
