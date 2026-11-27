@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## 网站
+
+手工活咨询静态网站已部署在 GitHub Pages：
+
+https://shougongwork.github.io/shougongwork/
+
+网站源码和图片资源保存在 [`site/`](./site/)；推送到 `main` 分支后会自动发布，也可以在 GitHub Actions 中手动运行 “Deploy static content to Pages”。
